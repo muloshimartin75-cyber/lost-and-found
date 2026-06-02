@@ -1,0 +1,109 @@
+.item-card {
+  display: flex;
+  flex-direction: column;
+  background: #1e1c18;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(200,169,110,0.35);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+.item-card-image {
+  position: relative;
+  height: 180px;
+  background: #15140f;
+  overflow: hidden;
+}
+
+.item-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.badge.lost   { background: rgba(224,85,85,0.9);  color: #fff; }
+.badge.found  { background: rgba(76,175,80,0.9);  color: #fff; }
+.badge.claimed{ background: rgba(91,141,238,0.9); color: #fff; }
+
+.category-tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0,0,0,0.6);
+  color: #c8bfaa;
+  font-size: 0.7rem;
+  padding: 3px 9px;
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+}
+
+.item-card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.item-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f5f0e8;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.item-desc {
+  font-size: 0.82rem;
+  color: #8a8070;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0;
+}
+
+.item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.meta-chip {
+  font-size: 0.72rem;
+  color: #6a6055;
+  background: rgba(255,255,255,0.04);
+  padding: 3px 8px;
+  border-radius: 8px;
+}
+
+.meta-date {
+  font-size: 0.72rem;
+  color: #5a5448;
+  margin-left: auto;
+}
